@@ -466,17 +466,24 @@ and per-year / per-setting CSV breakdowns where applicable.
 
 ## Citation
 
-If you use AndroTruth in your research, please cite our RAID 2026 paper:
+If you use AndroTruth in your research, please cite our [RAID 2026 paper](https://link.springer.com/chapter/10.1007/978-3-032-42936-0_2).
 
-> Hongpeng Bai, Yao Zhang, Minhong Dong, Shunzhe Zhao, Haobo Zhang, Lingyue Li, Yude Bai, Shuai Hu, and Guangquan Xu. *AndroTruth: A Reliable Benchmark Android Malware Dataset Derived from Technical Expert Reports*. RAID 2026, to appear.
+> Hongpeng Bai, Yao Zhang, Minhong Dong, Shunzhe Zhao, Haobo Zhang, Lingyue Li, Yude Bai, Shuai Hu, and Guangquan Xu (2027). AndroTruth: A Reliable Benchmark Android Malware Dataset Derived from Technical Expert Reports. In T. Bao, V. P. Kemerlis, and W. Meng (eds.), *Research in Attacks, Intrusions, and Defenses* (RAID 2026), Lecture Notes in Computer Science, vol. 17160, pp. 33–60. Springer, Cham. [https://doi.org/10.1007/978-3-032-42936-0_2](https://doi.org/10.1007/978-3-032-42936-0_2)
 
 ```bibtex
 @inproceedings{bai2026androtruth,
-  title     = {AndroTruth: A Reliable Benchmark Android Malware Dataset Derived from Technical Expert Reports},
+  title     = {{AndroTruth}: A Reliable Benchmark {Android} Malware Dataset Derived from Technical Expert Reports},
   author    = {Bai, Hongpeng and Zhang, Yao and Dong, Minhong and Zhao, Shunzhe and Zhang, Haobo and Li, Lingyue and Bai, Yude and Hu, Shuai and Xu, Guangquan},
-  booktitle = {Proceedings of RAID 2026},
-  year      = {2026},
-  note      = {To appear}
+  editor    = {Bao, Tiffany and Kemerlis, Vasileios P. and Meng, Weizhi},
+  booktitle = {Research in Attacks, Intrusions, and Defenses},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {17160},
+  pages     = {33--60},
+  year      = {2027},
+  publisher = {Springer Nature Switzerland},
+  address   = {Cham},
+  isbn      = {978-3-032-42936-0},
+  doi       = {10.1007/978-3-032-42936-0_2}
 }
 ```
 
